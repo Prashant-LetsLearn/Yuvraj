@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Yuvraj Real Estate Ventures LLP - Gurugram, India</title>
+    <meta name="description" content="Get in touch with Yuvraj Real Estate Ventures LLP. Contact us for residential, commercial, and investment property services in Delhi NCR.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#1e56a0',
+                            600: '#163f7a',
+                            700: '#0f2d5c',
+                            800: '#0a1f3d',
+                            900: '#051024',
+                        },
+                        accent: {
+                            gold: '#c5a572',
+                            light: '#d4bc91',
+                            dark: '#a08654',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif'],
+                        body: ['Source Sans 3', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img 
+                        src="https://static.readdy.ai/image/9611c0a277c9dbd48d4a6cc1c17881dc/92b7a715ed4d40a01972cb6fa01d6e62.jfif" 
+                        alt="Yuvraj Real Estate Ventures LLP" 
+                        class="h-12 w-auto"
+                    >
+                    <div class="hidden sm:block">
+                        <div class="font-display text-lg font-semibold text-primary-700 leading-tight">YUVRAJ REAL ESTATE</div>
+                        <div class="text-xs text-gray-500">VENTURES LLP</div>
+                    </div>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">Home</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">About Us</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="nav-link active text-gray-700 hover:text-primary-600 font-medium transition-colors">Contact</a>
+                </nav>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="tel:+918826687898" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center">
+                        <i class="ri-phone-line mr-2"></i>
+                        Call Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-gray-700">
+                    <i id="menuIcon" class="ri-menu-3-line text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
+                <nav class="py-4 border-t border-gray-100">
+                    <a href="index.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">Home</a>
+                    <a href="about.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">About Us</a>
+                    <a href="services.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">Services</a>
+                    <a href="contact.html" class="block py-3 text-primary-600 font-medium">Contact</a>
+                    <a href="tel:+918826687898" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center mt-4">
+                        <i class="ri-phone-line mr-2"></i>
+                        Call Now
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Page Hero -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-primary-600 to-primary-800 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full filter blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+        </div>
+        <div class="container mx-auto px-4 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="font-display text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h1>
+                <p class="text-xl text-primary-100">Get in touch with our real estate experts for personalized assistance</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <!-- Contact Info Cards -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="card-hover bg-white p-8 rounded-2xl shadow-sm text-center reveal">
+                        <div class="w-16 h-16 mx-auto mb-6 bg-primary-100 rounded-full flex items-center justify-center">
+                            <i class="ri-phone-line text-2xl text-primary-600"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-semibold text-gray-900 mb-2">Phone</h3>
+                        <p class="text-gray-600 mb-4">Call us for immediate assistance</p>
+                        <a href="tel:+918826687898" class="text-primary-600 font-semibold hover:text-primary-700 transition-colors">+91 8826687898</a>
+                    </div>
+                    
+                    <div class="card-hover bg-white p-8 rounded-2xl shadow-sm text-center reveal" style="animation-delay: 0.1s;">
+                        <div class="w-16 h-16 mx-auto mb-6 bg-accent-gold/20 rounded-full flex items-center justify-center">
+                            <i class="ri-mail-line text-2xl text-accent-dark"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-semibold text-gray-900 mb-2">Email</h3>
+                        <p class="text-gray-600 mb-4">Send us an email anytime</p>
+                        <a href="mailto:yuvrajrealestateventuresllp@gmail.com" class="text-primary-600 font-semibold hover:text-primary-700 transition-colors break-all">yuvrajrealestateventuresllp@gmail.com</a>
+                    </div>
+                    
+                    <div class="card-hover bg-white p-8 rounded-2xl shadow-sm text-center reveal" style="animation-delay: 0.2s;">
+                        <div class="w-16 h-16 mx-auto mb-6 bg-green-100 rounded-full flex items-center justify-center">
+                            <i class="ri-map-pin-line text-2xl text-green-600"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-semibold text-gray-900 mb-2">Office Address</h3>
+                        <p class="text-gray-600 mb-4">Visit our office for consultation</p>
+                        <p class="text-gray-700 text-sm">H. No 400, Gali No 1A, Bhawani Enclave, Bhondsi, Gurgaon, Haryana – 122102</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Business Hours & Contact Form -->
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+                    <!-- Business Hours -->
+                    <div class="lg:col-span-2 reveal">
+                        <div class="bg-white p-8 rounded-2xl shadow-sm h-full">
+                            <h3 class="font-display text-2xl font-bold text-gray-900 mb-6">Business Hours</h3>
+                            <div class="space-y-6">
+                                <div class="flex justify-between items-center pb-4 border-b border-gray-100">
+                                    <span class="font-medium text-gray-900">Monday - Friday</span>
+                                    <span class="text-gray-600">9:00 AM - 7:00 PM</span>
+                                </div>
+                                <div class="flex justify-between items-center pb-4 border-b border-gray-100">
+                                    <span class="font-medium text-gray-900">Saturday - Sunday</span>
+                                    <span class="text-gray-600">10:00 AM - 6:00 PM</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-8 pt-6 border-t border-gray-100">
+                                <h4 class="font-semibold text-gray-900 mb-4">Follow Us</h4>
+                                <div class="flex space-x-4">
+                                    <a href="https://www.facebook.com/profile.php?id=61578753051248" target="_blank" rel="noopener noreferrer" class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center hover:bg-primary-200 transition-colors">
+                                        <i class="ri-facebook-fill text-xl text-primary-600"></i>
+                                    </a>
+                                    <a href="#" class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center hover:bg-primary-200 transition-colors">
+                                        <i class="ri-twitter-fill text-xl text-primary-600"></i>
+                                    </a>
+                                    <a href="#" class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center hover:bg-primary-200 transition-colors">
+                                        <i class="ri-linkedin-fill text-xl text-primary-600"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <!-- WhatsApp CTA -->
+                            <div class="mt-8 pt-6 border-t border-gray-100">
+                                <h4 class="font-semibold text-gray-900 mb-4">Quick Connect</h4>
+                                <a href="https://wa.me/918826687898" target="_blank" rel="noopener noreferrer" class="w-full bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center justify-center transition-colors">
+                                    <i class="ri-whatsapp-line text-xl mr-2"></i>
+                                    Chat on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-3 reveal" style="animation-delay: 0.1s;">
+                        <div class="bg-white p-8 rounded-2xl shadow-sm">
+                            <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Send Us a Message</h3>
+                            <p class="text-gray-600 mb-8">Fill out the form below and we'll get back to you within 24 hours</p>
+                            
+                            <form id="contactForm" class="space-y-6">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                                        <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all" placeholder="Enter your full name">
+                                    </div>
+                                    <div>
+                                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+                                        <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all" placeholder="Enter your email">
+                                    </div>
+                                </div>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all" placeholder="Enter your phone number">
+                                    </div>
+                                    <div>
+                                        <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Service Interested In</label>
+                                        <select id="service" name="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all bg-white">
+                                            <option value="">Select a service</option>
+                                            <option value="residential-buying">Residential Property Buying</option>
+                                            <option value="residential-selling">Residential Property Selling</option>
+                                            <option value="commercial-leasing">Commercial Property Leasing</option>
+                                            <option value="property-management">Property Management</option>
+                                            <option value="investment-advisory">Investment Advisory</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+                                    <textarea id="message" name="message" rows="5" required maxlength="500" class="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all resize-none" placeholder="Tell us about your real estate needs..."></textarea>
+                                    <p class="text-sm text-gray-500 mt-1"><span id="charCount">0</span>/500 characters</p>
+                                </div>
+                                
+                                <div id="formMessage" class="hidden p-4 rounded-lg"></div>
+                                
+                                <button type="submit" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold inline-flex items-center">
+                                    <i class="ri-send-plane-line mr-2"></i>
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Section -->
+            <div class="max-w-6xl mx-auto mt-16 reveal">
+                <div class="bg-white p-4 rounded-2xl shadow-sm">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.8374949437543!2d77.0441!3d28.3657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDIxJzU2LjUiTiA3N8KwMDInMzguOCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                        width="100%" 
+                        height="400" 
+                        style="border:0; border-radius: 12px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-4 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img 
+                            src="https://static.readdy.ai/image/9611c0a277c9dbd48d4a6cc1c17881dc/92b7a715ed4d40a01972cb6fa01d6e62.jfif" 
+                            alt="Yuvraj Real Estate Ventures LLP" 
+                            class="h-10 w-auto"
+                        >
+                        <div class="font-display text-lg font-semibold text-primary-300">
+                            YUVRAJ REAL ESTATE
+                        </div>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        A trusted real estate brokerage firm based in Gurugram, India, specializing in residential, commercial, and investment properties.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=61578753051248" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-linkedin-fill text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-accent-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-accent-gold transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-accent-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Residential Properties</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Commercial Properties</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Property Management</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Investment Advisory</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Contact Info</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="ri-map-pin-line text-accent-gold mt-1 mr-3"></i>
+                            <p class="text-gray-400 text-sm">
+                                H. No 400, Gali No 1A, Bhawani Enclave, Bhondsi, Gurgaon, Haryana – 122102
+                            </p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-phone-line text-accent-gold mr-3"></i>
+                            <a href="tel:+918826687898" class="text-gray-400 hover:text-accent-gold transition-colors">+91 8826687898</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-mail-line text-accent-gold mr-3"></i>
+                            <a href="mailto:yuvrajrealestateventuresllp@gmail.com" class="text-gray-400 hover:text-accent-gold transition-colors text-sm">yuvrajrealestateventuresllp@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="border-t border-gray-800">
+            <div class="container mx-auto px-4 lg:px-8 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-500 text-sm">
+                        © 2024 Yuvraj Real Estate Ventures LLP. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

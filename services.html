@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Yuvraj Real Estate Ventures LLP - Gurugram, India</title>
+    <meta name="description" content="Explore our comprehensive real estate services - Residential Properties, Commercial Real Estate, Corporate Solutions, and Property Management in Delhi NCR.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#1e56a0',
+                            600: '#163f7a',
+                            700: '#0f2d5c',
+                            800: '#0a1f3d',
+                            900: '#051024',
+                        },
+                        accent: {
+                            gold: '#c5a572',
+                            light: '#d4bc91',
+                            dark: '#a08654',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif'],
+                        body: ['Source Sans 3', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-3">
+                    <img 
+                        src="https://static.readdy.ai/image/9611c0a277c9dbd48d4a6cc1c17881dc/92b7a715ed4d40a01972cb6fa01d6e62.jfif" 
+                        alt="Yuvraj Real Estate Ventures LLP" 
+                        class="h-12 w-auto"
+                    >
+                    <div class="hidden sm:block">
+                        <div class="font-display text-lg font-semibold text-primary-700 leading-tight">YUVRAJ REAL ESTATE</div>
+                        <div class="text-xs text-gray-500">VENTURES LLP</div>
+                    </div>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">Home</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">About Us</a>
+                    <a href="services.html" class="nav-link active text-gray-700 hover:text-primary-600 font-medium transition-colors">Services</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-primary-600 font-medium transition-colors">Contact</a>
+                </nav>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center">
+                        <i class="ri-phone-line mr-2"></i>
+                        Get in Touch
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2 text-gray-700">
+                    <i id="menuIcon" class="ri-menu-3-line text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu lg:hidden">
+                <nav class="py-4 border-t border-gray-100">
+                    <a href="index.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">Home</a>
+                    <a href="about.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">About Us</a>
+                    <a href="services.html" class="block py-3 text-primary-600 font-medium">Services</a>
+                    <a href="contact.html" class="block py-3 text-gray-700 hover:text-primary-600 transition-colors">Contact</a>
+                    <a href="contact.html" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center mt-4">
+                        <i class="ri-phone-line mr-2"></i>
+                        Get in Touch
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Page Hero -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-primary-600 to-primary-800 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full filter blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+        </div>
+        <div class="container mx-auto px-4 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="font-display text-4xl md:text-5xl font-bold text-white mb-4">Our Services</h1>
+                <p class="text-xl text-primary-100">Professional real estate solutions tailored to meet your unique needs</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Detailed Services Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 gold-line gold-line-center">
+                    Our Real Estate Services
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mt-6">
+                    Professional Solutions for Every Need
+                </p>
+            </div>
+            
+            <!-- Service 1: Residential -->
+            <div class="max-w-6xl mx-auto mb-20 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-primary-100 px-4 py-2 rounded-full mb-6">
+                            <span class="w-2 h-2 bg-primary-500 rounded-full"></span>
+                            <span class="text-primary-700 text-sm font-semibold">SERVICE 01</span>
+                        </div>
+                        <h3 class="font-display text-3xl font-bold text-gray-900 mb-6">Residential Property Services</h3>
+                        <p class="text-lg text-gray-700 mb-8">
+                            We help you buy, sell, or rent residential properties across Gurugram and Delhi NCR. Our comprehensive residential services include:
+                        </p>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-primary-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Apartments, Villas, and Independent Houses</h4>
+                                    <p class="text-gray-600 mt-1">Complete assistance in buying and selling all types of residential properties</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-primary-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Short-term & Long-term Rental Assistance</h4>
+                                    <p class="text-gray-600 mt-1">Professional rental services for both landlords and tenants</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-primary-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Property Investment Advisory</h4>
+                                    <p class="text-gray-600 mt-1">Expert guidance on residential property investments and market trends</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-primary-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-primary-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Documentation and Legal Support</h4>
+                                    <p class="text-gray-600 mt-1">Complete paperwork assistance and legal compliance support</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <img 
+                            src="https://readdy.ai/api/search-image?query=Modern%20luxury%20residential%20apartment%20building%20in%20Gurgaon%20with%20contemporary%20architecture%20and%20beautiful%20landscaping%2C%20premium%20housing%20complex%20with%20balconies%20and%20glass%20facades%2C%20upscale%20residential%20property%20exterior%20during%20golden%20hour%2C%20professional%20real%20estate%20photography&width=600&height=500&seq=residential-detail-01&orientation=portrait"
+                            alt="Residential Property Services"
+                            class="w-full rounded-2xl shadow-xl"
+                        >
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 2: Commercial -->
+            <div class="max-w-6xl mx-auto mb-20 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <img 
+                            src="https://readdy.ai/api/search-image?query=Premium%20commercial%20office%20building%20in%20Gurgaon%20business%20district%20with%20modern%20glass%20architecture%2C%20corporate%20headquarters%20exterior%20with%20professional%20landscaping%2C%20high-rise%20commercial%20complex%20with%20retail%20spaces%20at%20ground%20level%2C%20professional%20commercial%20real%20estate%20photography%20during%20daytime&width=600&height=500&seq=commercial-detail-01&orientation=portrait"
+                            alt="Commercial Property Services"
+                            class="w-full rounded-2xl shadow-xl"
+                        >
+                    </div>
+                    
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center space-x-2 bg-amber-100 px-4 py-2 rounded-full mb-6">
+                            <span class="w-2 h-2 bg-amber-500 rounded-full"></span>
+                            <span class="text-amber-700 text-sm font-semibold">SERVICE 02</span>
+                        </div>
+                        <h3 class="font-display text-3xl font-bold text-gray-900 mb-6">Commercial Property Services</h3>
+                        <p class="text-lg text-gray-700 mb-8">
+                            Strategic commercial spaces for your business success:
+                        </p>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Office Spaces & IT Parks</h4>
+                                    <p class="text-gray-600 mt-1">Premium office spaces in prime business locations</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Retail Shops & Showrooms</h4>
+                                    <p class="text-gray-600 mt-1">High-visibility retail spaces in commercial hubs</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Industrial & Warehouse Properties</h4>
+                                    <p class="text-gray-600 mt-1">Strategic industrial locations for logistics and manufacturing</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Commercial Investment Advisory</h4>
+                                    <p class="text-gray-600 mt-1">Expert guidance for commercial property investments</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 3: Corporate -->
+            <div class="max-w-6xl mx-auto mb-20 reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-green-100 px-4 py-2 rounded-full mb-6">
+                            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                            <span class="text-green-700 text-sm font-semibold">SERVICE 03</span>
+                        </div>
+                        <h3 class="font-display text-3xl font-bold text-gray-900 mb-6">Corporate Real Estate Support</h3>
+                        <p class="text-lg text-gray-700 mb-8">
+                            We provide end-to-end corporate property solutions tailored for businesses:
+                        </p>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Office Space Planning and Optimization</h4>
+                                    <p class="text-gray-600 mt-1">Strategic planning to maximize efficiency and productivity</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Lease Management & Legal Documentation</h4>
+                                    <p class="text-gray-600 mt-1">Complete lease administration and legal support</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Portfolio Management for Multiple Locations</h4>
+                                    <p class="text-gray-600 mt-1">Comprehensive management of your entire real estate portfolio</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Strategic Property Advisory</h4>
+                                    <p class="text-gray-600 mt-1">Expert consultation for corporate real estate strategy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <img 
+                            src="https://readdy.ai/api/search-image?query=Corporate%20business%20executives%20in%20modern%20office%20boardroom%20discussing%20real%20estate%20portfolio%20management%20with%20city%20skyline%20view%20through%20large%20windows%2C%20professional%20business%20meeting%20environment%20with%20strategic%20planning%20documents%20on%20conference%20table%2C%20contemporary%20office%20interior%20design%20with%20glass%20walls%20and%20modern%20furniture%2C%20natural%20lighting%20creating%20professional%20atmosphere&width=600&height=500&seq=corporate-support-01&orientation=portrait"
+                            alt="Corporate Real Estate Support"
+                            class="w-full rounded-2xl shadow-xl"
+                        >
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service 4: Property Management -->
+            <div class="max-w-6xl mx-auto reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <img 
+                            src="https://readdy.ai/api/search-image?query=Professional%20property%20management%20team%20conducting%20maintenance%20inspection%20in%20modern%20residential%20complex%2C%20property%20managers%20with%20clipboards%20and%20tablets%20reviewing%20building%20facilities%2C%20well-maintained%20apartment%20building%20exterior%20with%20landscaped%20grounds%2C%20property%20maintenance%20staff%20coordinating%20facility%20upkeep%2C%20organized%20professional%20service%20environment&width=600&height=500&seq=property-management-01&orientation=portrait"
+                            alt="Property Management Services"
+                            class="w-full rounded-2xl shadow-xl"
+                        >
+                    </div>
+                    
+                    <div class="order-1 lg:order-2">
+                        <div class="inline-flex items-center space-x-2 bg-purple-100 px-4 py-2 rounded-full mb-6">
+                            <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+                            <span class="text-purple-700 text-sm font-semibold">SERVICE 04</span>
+                        </div>
+                        <h3 class="font-display text-3xl font-bold text-gray-900 mb-6">Property Management Services</h3>
+                        <p class="text-lg text-gray-700 mb-8">
+                            Our property management services ensure smooth operations and peace of mind:
+                        </p>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Tenant Management and Rent Collection</h4>
+                                    <p class="text-gray-600 mt-1">Comprehensive tenant relations and efficient rent collection systems</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Property Maintenance & Inspections</h4>
+                                    <p class="text-gray-600 mt-1">Regular maintenance schedules and thorough property inspections</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Lease Agreements and Documentation</h4>
+                                    <p class="text-gray-600 mt-1">Professional lease preparation and legal documentation services</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-4 mt-0.5 flex-shrink-0">
+                                    <i class="ri-check-line text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Reporting and Performance Tracking</h4>
+                                    <p class="text-gray-600 mt-1">Detailed reports and analytics to track property performance</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary-600 to-primary-800 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full filter blur-3xl transform -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-accent-gold rounded-full filter blur-3xl transform translate-x-1/2 translate-y-1/2"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 lg:px-8 relative z-10">
+            <div class="max-w-4xl mx-auto text-center reveal">
+                <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6">
+                    Ready to Get Started?
+                </h2>
+                <p class="text-xl text-primary-100 mb-10 max-w-2xl mx-auto">
+                    Let our experienced team provide you with tailored real estate solutions that meet your specific needs and exceed your expectations.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg inline-flex items-center justify-center transition-all">
+                        <i class="ri-phone-line mr-2"></i>
+                        Contact Us Today
+                    </a>
+                    <a href="tel:+918826687898" class="border-2 border-white/30 text-white hover:bg-white hover:text-primary-600 px-8 py-4 rounded-lg font-semibold text-lg inline-flex items-center justify-center transition-all">
+                        <i class="ri-calendar-line mr-2"></i>
+                        Schedule Free Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-4 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img 
+                            src="https://static.readdy.ai/image/9611c0a277c9dbd48d4a6cc1c17881dc/92b7a715ed4d40a01972cb6fa01d6e62.jfif" 
+                            alt="Yuvraj Real Estate Ventures LLP" 
+                            class="h-10 w-auto"
+                        >
+                        <div class="font-display text-lg font-semibold text-primary-300">
+                            YUVRAJ REAL ESTATE
+                        </div>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        A trusted real estate brokerage firm based in Gurugram, India, specializing in residential, commercial, and investment properties.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=61578753051248" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
+                            <i class="ri-linkedin-fill text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-accent-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-accent-gold transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-accent-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Residential Properties</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Commercial Properties</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Property Management</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-accent-gold transition-colors">Investment Advisory</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-display text-lg font-semibold mb-6">Contact Info</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="ri-map-pin-line text-accent-gold mt-1 mr-3"></i>
+                            <p class="text-gray-400 text-sm">
+                                H. No 400, Gali No 1A, Bhawani Enclave, Bhondsi, Gurgaon, Haryana – 122102
+                            </p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-phone-line text-accent-gold mr-3"></i>
+                            <a href="tel:+918826687898" class="text-gray-400 hover:text-accent-gold transition-colors">+91 8826687898</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-mail-line text-accent-gold mr-3"></i>
+                            <a href="mailto:yuvrajrealestateventuresllp@gmail.com" class="text-gray-400 hover:text-accent-gold transition-colors text-sm">yuvrajrealestateventuresllp@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="border-t border-gray-800">
+            <div class="container mx-auto px-4 lg:px-8 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-500 text-sm">
+                        © 2024 Yuvraj Real Estate Ventures LLP. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
